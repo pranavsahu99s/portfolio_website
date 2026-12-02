@@ -16,6 +16,8 @@ db_url = os.environ.get('DATABASE_URL', 'sqlite:///portfolio.db')
 if db_url.startswith('postgres://'):
     db_url = db_url.replace('postgres://', 'postgresql://', 1)
 app.config['SQLALCHEMY_DATABASE_URI'] = db_url
+# Neon closes idle connections; test each pooled connection before use instead of failing with a 500
+app.config['SQLALCHEMY_ENGINE_OPTIONS'] = {'pool_pre_ping': True}
 
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
