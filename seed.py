@@ -126,7 +126,7 @@ def seed_data(reset=False):
             title="RIVA: Autonomous AI Desk Companion",
             description="An 8-DOF quadruped desk robot that roams with cliff and distance sensing and holds hands-free voice conversations. A Gemini persona returns JSON actions and ElevenLabs speech, streamed over WebSocket to dual-core FreeRTOS firmware with an interrupt-driven cliff reflex. Co-built with Ayush Kumar; 3rd of 15+ projects at Amity Innovation Day.",
             tags="ESP32-S3,FreeRTOS,C++,React Native,Gemini,ElevenLabs",
-            image_path="raiot-logo.jpeg",
+            image_path="riva.jpg",
             github_link="https://github.com/pranavsahu99s/riva-desk-companion",
             external_link="#"
         )
@@ -155,7 +155,7 @@ def seed_data(reset=False):
             tags="Python,SQL,Streamlit,Plotly,AWS EC2,S3",
             image_path="skillmetrics.jpg",
             github_link="https://github.com/pranavsahu99s/skillmetrics",
-            external_link="#"
+            external_link="https://skillmetrics.pranavsahu.me"
         )
         p5 = Project(
             display_order=50,
