@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pranav Sahu - Portfolio</title>
+    <title>Pranav Sahu - AI/ML Builder</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -275,8 +275,12 @@
                                 </div>
                                 <div class="flex items-center justify-between">
                                     <div class="flex items-center space-x-4">
-                                        <a href="{{ project.github_link }}" class="text-sky-400 hover:text-sky-300 transition-colors"><i data-lucide="github" class="w-6 h-6"></i></a>
-                                        <a href="{{ project.external_link }}" class="text-sky-400 hover:text-sky-300 transition-colors"><i data-lucide="external-link" class="w-6 h-6"></i></a>
+                                        {% if project.github_link and project.github_link != '#' %}
+                                        <a href="{{ project.github_link }}" target="_blank" class="text-sky-400 hover:text-sky-300 transition-colors"><i data-lucide="github" class="w-6 h-6"></i></a>
+                                        {% endif %}
+                                        {% if project.external_link and project.external_link != '#' %}
+                                        <a href="{{ project.external_link }}" target="_blank" class="text-sky-400 hover:text-sky-300 transition-colors"><i data-lucide="external-link" class="w-6 h-6"></i></a>
+                                        {% endif %}
                                     </div>
                                 </div>
                             </div>
@@ -356,7 +360,7 @@
     <footer class="bg-slate-900 relative z-10">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div class="flex flex-col md:flex-row justify-between items-center">
-                <p class="text-gray-400 mb-4 md:mb-0">&copy; 2025 Pranav Sahu. All Rights Reserved.</p>
+                <p class="text-gray-400 mb-4 md:mb-0">&copy; 2026 Pranav Sahu. All Rights Reserved.</p>
                 <div class="flex items-center space-x-6 mr-14">
                     <a href="https://github.com/pranavsahu99s" target="_blank" class="text-gray-400 hover:text-sky-400 transition-colors"><i data-lucide="github" class="w-6 h-6"></i></a>
                     <a href="https://www.linkedin.com/in/pranav-sahu-2353a5317" target="_blank" class="text-gray-400 hover:text-sky-400 transition-colors"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
